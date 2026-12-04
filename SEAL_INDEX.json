@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e425-ledger-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e425-ledger-2026-11-27/",
+   "decision_id": "fd_ae8f24944e3e4447b681a6f7",
+   "ip_flagged": 0,
+   "merkle_root": "6970134b9fabcbe3c0236072d0a5fb0346fdf78048b45c7ed04d21990ed8ce61",
+   "seal_label": "OMEGA-000000589",
+   "seal_number": 589,
+   "sealed_at": "2026-11-27T16:12:18Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_ledger_offline.py: exit 0 \u00b7 OK 18/18  verdict=EQUAL_EXPERIENCE_LEDGER_VERIFIED"
+  }
+ }
+}
